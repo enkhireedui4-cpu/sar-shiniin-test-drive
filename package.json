@@ -1,0 +1,10 @@
+{
+  "name": "sar-shiniin-test-drive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/backend.test.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MEGA Test Drive бүртгэл | Sain Motors</title>
+  <meta name="description" content="2027.01.09, Бямба гараг. BYD 4S Showroom, Цамбагаравын баруун урд. Туршилтын жолоодлогод бүртгүүлэх.">
+  <meta name="theme-color" content="#0b5be0">
+  <link rel="canonical" href="%SITE_URL%/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="%SITE_URL%/">
+  <meta property="og:title" content="MEGA Test Drive: Сар шинийн тест драйв">
+  <meta property="og:description" content="2027.01.09, Бямба гараг. BYD 4S Showroom. Энд дарж бүртгүүлнэ үү.">
+  <meta property="og:image" content="%SITE_URL%/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="preload" href="assets/montserrat-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" class="defs"><symbol id="corner" viewBox="0 0 19 19"><path d="M0 0h3v1H0zM4 0h7v1H4zM12 0h3v1H12zM16 0h3v1H16zM0 1h1v1H0zM2 1h1v1H2zM4 1h1v1H4zM10 1h1v1H10zM12 1h1v1H12zM14 1h1v1H14zM16 1h1v1H16zM18 1h1v1H18zM0 2h9v1H0zM10 2h3v1H10zM14 2h1v1H14zM16 2h3v1H16zM2 3h1v1H2zM4 3h1v1H4zM6 3h1v1H6zM14 3h1v1H14zM18 3h1v1H18zM0 4h9v1H0zM14 4h1v1H14zM18 4h1v1H18zM0 5h1v1H0zM2 5h1v1H2zM4 5h1v1H4zM8 5h1v1H8zM11 5h8v1H11zM0 6h1v1H0zM2 6h3v1H2zM6 6h1v1H6zM8 6h2v1H8zM0 7h1v1H0zM2 7h1v1H2zM4 7h1v1H4zM8 7h1v1H8zM0 8h1v1H0zM2 8h1v1H2zM4 8h5v1H4zM0 9h1v1H0zM6 9h1v1H6zM0 10h3v1H0zM2 11h1v1H2zM5 11h1v1H5zM0 12h3v1H0zM5 12h1v1H5zM0 13h1v1H0zM5 13h1v1H5zM0 14h6v1H0zM5 15h1v1H5zM0 16h3v1H0zM5 16h1v1H5zM0 17h1v1H0zM2 17h1v1H2zM5 17h1v1H5zM0 18h6v1H0z"/></symbol></svg>
+
+  <div class="page">
+    <div class="frame" aria-hidden="true">
+      <svg><use href="#corner"/></svg>
+      <svg><use href="#corner"/></svg>
+      <svg><use href="#corner"/></svg>
+      <svg><use href="#corner"/></svg>
+    </div>
+
+    <header>
+      <img class="company" src="assets/sain-motors.svg" width="1860" height="543" alt="Sain Motors">
+    </header>
+
+    <main>
+      <h1>
+        <img src="assets/event-logo-720.webp"
+             srcset="assets/event-logo-720.webp 720w, assets/event-logo-1120.webp 1120w"
+             sizes="(min-width: 640px) 520px, 240px" width="2304" height="708" fetchpriority="high"
+             alt="MEGA Event Test Drive. Сар шинийн тест драйв">
+      </h1>
+
+      <p class="when"><time datetime="2027-01-09">2027.01.09</time>, Бямба гараг, 11:00–18:00</p>
+      <p class="where"><a href="https://www.google.com/maps?cid=7583643757373285432" target="_blank" rel="noopener">BYD 4S Showroom, Цамбагаравын баруун урд</a></p>
+
+      <form id="form" action="%ENDPOINT%" method="post" novalidate>
+        <fieldset aria-describedby="slot-error">
+          <legend>Ирэх цагаа сонгоно уу</legend>
+          <div class="slots">
+            <label><input type="radio" name="slot" value="11:00–13:00"><span>11:00–13:00</span></label>
+            <label><input type="radio" name="slot" value="13:00–15:00"><span>13:00–15:00</span></label>
+            <label><input type="radio" name="slot" value="15:00–17:00"><span>15:00–17:00</span></label>
+            <label><input type="radio" name="slot" value="17:00–18:00"><span>17:00–18:00</span></label>
+          </div>
+          <p class="error" id="slot-error"></p>
+        </fieldset>
+
+        <div class="field">
+          <input id="name" name="name" type="text" placeholder=" " autocomplete="name" autocapitalize="words" enterkeyhint="next" maxlength="60" aria-describedby="name-error" required>
+          <label for="name">Таны нэр</label>
+          <p class="error" id="name-error"></p>
+        </div>
+
+        <div class="field">
+          <input id="phone" name="phone" type="tel" placeholder=" " inputmode="numeric" autocomplete="tel-national" enterkeyhint="done" maxlength="14" aria-describedby="phone-error" required>
+          <label for="phone">Утасны дугаар</label>
+          <p class="error" id="phone-error"></p>
+        </div>
+
+        <p class="notice" id="notice" role="alert" hidden></p>
+
+        <button class="action" id="submit" type="submit">Бүртгүүлэх</button>
+      </form>
+
+      <section class="done" id="done" aria-labelledby="done-title" hidden>
+        <svg class="check" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 25l10 10 19-22"/></svg>
+        <h2 id="done-title" tabindex="-1"></h2>
+        <p>1 сарын 9, Бямба гараг</p>
+        <p class="done-slot" id="done-slot"></p>
+        <a class="action" href="https://www.google.com/maps?cid=7583643757373285432" target="_blank" rel="noopener">Байршил харах</a>
+        <button class="quiet" id="again" type="button">Өөр хүн бүртгүүлэх</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Бүртгүүлсэн эхний 50 зочин азын хүрд эргүүлэх эрхтэй</p>
+      <a href="tel:+97689102070">8910-2070</a>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
