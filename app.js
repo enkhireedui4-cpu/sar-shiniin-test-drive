@@ -142,7 +142,7 @@
       say('');
       showDone(result.slot, result.duplicate && !result.attempt && !resend);
       $('done-title').focus({ preventScroll: true });
-      scrollTo({ top: 0, behavior: 'smooth' });
+      done.scrollIntoView({ block: 'center', behavior: 'smooth' });
       return;
     }
     if (result.field) {
